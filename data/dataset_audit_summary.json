@@ -1,0 +1,213 @@
+{
+  "raw_files_count": 14,
+  "raw_rows_loaded": 7676721,
+  "duplicate_ride_ids_removed": 35,
+  "combined_dedup_rows": 7676686,
+  "analysis_window": {
+    "start": "2025-08-01",
+    "end_exclusive": "2026-08-01"
+  },
+  "total_12m_rides": 6037978,
+  "recorded_unique_days": 365,
+  "first_ride": "2025-08-01 00:00:32.506000",
+  "last_ride": "2026-07-31 23:59:49.653000",
+  "zero_duration_rides": 0,
+  "missing_durations": 0,
+  "duration_status_counts": {
+    "Retained": 5871711,
+    "Short ride (<=60 sec)": 160903,
+    "Over 24 hours": 5335,
+    "Negative duration": 29
+  },
+  "rideable_types_raw": {
+    "electric_bike": 4146740,
+    "classic_bike": 1891238
+  },
+  "rideable_types_retained": {
+    "electric_bike": 3985820,
+    "classic_bike": 1885891
+  },
+  "dst_audit": {
+    "fall_2025_11_02_hour1_total": 417,
+    "fall_2025_11_02_negative": 29,
+    "spring_2026_03_08_crossing_2am": 28,
+    "total_dst_flagged_rides": 445
+  },
+  "column_completeness_12m": {
+    "ride_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    },
+    "rideable_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    },
+    "started_at": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    },
+    "ended_at": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    },
+    "start_station_name": {
+      "missing_count": 1273194,
+      "missing_pct": 21.09,
+      "complete_pct": 78.91
+    },
+    "start_station_id": {
+      "missing_count": 1273194,
+      "missing_pct": 21.09,
+      "complete_pct": 78.91
+    },
+    "end_station_name": {
+      "missing_count": 1336779,
+      "missing_pct": 22.14,
+      "complete_pct": 77.86
+    },
+    "end_station_id": {
+      "missing_count": 1336779,
+      "missing_pct": 22.14,
+      "complete_pct": 77.86
+    },
+    "start_lat": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    },
+    "start_lng": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    },
+    "end_lat": {
+      "missing_count": 5431,
+      "missing_pct": 0.09,
+      "complete_pct": 99.91
+    },
+    "end_lng": {
+      "missing_count": 5431,
+      "missing_pct": 0.09,
+      "complete_pct": 99.91
+    },
+    "member_casual": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "complete_pct": 100.0
+    }
+  },
+  "sensitivity_cohorts": [
+    {
+      "cohort": "Raw (All 12M Unique)",
+      "total_rides": 6037978,
+      "pct_of_raw": 100.0,
+      "overall_mean_min": 15.55,
+      "overall_median_min": 9.34,
+      "by_rider": {
+        "member": {
+          "count": 3886927,
+          "share_pct": 64.37,
+          "mean_min": 12.39,
+          "median_min": 8.58,
+          "p25_min": 5.02,
+          "p75_min": 14.57,
+          "p90_min": 23.42
+        },
+        "casual": {
+          "count": 2151051,
+          "share_pct": 35.63,
+          "mean_min": 21.25,
+          "median_min": 11.06,
+          "p25_min": 6.17,
+          "p75_min": 20.28,
+          "p90_min": 37.03
+        }
+      }
+    },
+    {
+      "cohort": "Primary Retained (>1 min to <=24 hrs)",
+      "total_rides": 5871711,
+      "pct_of_raw": 97.246,
+      "overall_mean_min": 14.62,
+      "overall_median_min": 9.59,
+      "by_rider": {
+        "member": {
+          "count": 3802825,
+          "share_pct": 64.77,
+          "mean_min": 12.27,
+          "median_min": 8.75,
+          "p25_min": 5.22,
+          "p75_min": 14.76,
+          "p90_min": 23.62
+        },
+        "casual": {
+          "count": 2068886,
+          "share_pct": 35.23,
+          "mean_min": 18.94,
+          "median_min": 11.48,
+          "p25_min": 6.63,
+          "p75_min": 20.73,
+          "p90_min": 37.44
+        }
+      }
+    },
+    {
+      "cohort": "Core Valid (>1 min to <=3 hrs)",
+      "total_rides": 5861144,
+      "pct_of_raw": 97.071,
+      "overall_mean_min": 13.82,
+      "overall_median_min": 9.57,
+      "by_rider": {
+        "member": {
+          "count": 3798558,
+          "share_pct": 64.81,
+          "mean_min": 11.78,
+          "median_min": 8.74,
+          "p25_min": 5.22,
+          "p75_min": 14.73,
+          "p90_min": 23.52
+        },
+        "casual": {
+          "count": 2062586,
+          "share_pct": 35.19,
+          "mean_min": 17.57,
+          "median_min": 11.44,
+          "p25_min": 6.62,
+          "p75_min": 20.59,
+          "p90_min": 36.84
+        }
+      }
+    },
+    {
+      "cohort": "Primary Excluding DST Transition Hours",
+      "total_rides": 5871312,
+      "pct_of_raw": 97.24,
+      "overall_mean_min": 14.62,
+      "overall_median_min": 9.59,
+      "by_rider": {
+        "member": {
+          "count": 3802634,
+          "share_pct": 64.77,
+          "mean_min": 12.27,
+          "median_min": 8.75,
+          "p25_min": 5.22,
+          "p75_min": 14.76,
+          "p90_min": 23.62
+        },
+        "casual": {
+          "count": 2068678,
+          "share_pct": 35.23,
+          "mean_min": 18.94,
+          "median_min": 11.48,
+          "p25_min": 6.63,
+          "p75_min": 20.73,
+          "p90_min": 37.45
+        }
+      }
+    }
+  ]
+}

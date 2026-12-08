@@ -1,0 +1,9 @@
+cohort_sort,cohort,total_cohort_rides,pct_of_raw,member_casual,rider_label,rider_rides,rider_share_pct,mean_min,median_min,p25_min,p75_min,p90_min
+1,Raw (All 12M Unique),6037978,100.0,member,Annual Member,3886927,64.37,12.39,8.58,5.02,14.57,23.42
+1,Raw (All 12M Unique),6037978,100.0,casual,Casual Rider,2151051,35.63,21.25,11.06,6.17,20.28,37.03
+2,Primary Retained (>1 min to <=24 hrs),5871711,97.246,member,Annual Member,3802825,64.77,12.27,8.75,5.22,14.76,23.62
+2,Primary Retained (>1 min to <=24 hrs),5871711,97.246,casual,Casual Rider,2068886,35.23,18.94,11.48,6.63,20.73,37.44
+3,Core Valid (>1 min to <=3 hrs),5861144,97.071,member,Annual Member,3798558,64.81,11.78,8.74,5.22,14.73,23.52
+3,Core Valid (>1 min to <=3 hrs),5861144,97.071,casual,Casual Rider,2062586,35.19,17.57,11.44,6.62,20.59,36.84
+4,Primary Excluding DST Transition Hours,5871312,97.24,member,Annual Member,3802634,64.77,12.27,8.75,5.22,14.76,23.62
+4,Primary Excluding DST Transition Hours,5871312,97.24,casual,Casual Rider,2068678,35.23,18.94,11.48,6.63,20.73,37.45
