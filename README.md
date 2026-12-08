@@ -15,13 +15,13 @@
 | Deliverable | Format | Link |
 |---|---|---|
 | **Interactive Tableau Public Workbook** (3 Dashboards) | Live Web App | 🔗 [**View Live Workbook on Tableau Public**](https://public.tableau.com/app/profile/akshat.maindoli/viz/GoogleCapstoneProjectAnalysingCyclisticData/ExecutiveDashboard) |
-| **Standalone Interactive HTML Dashboard** (Live Duration Sliders & Excluded Toggle) | Zero-Dependency HTML | 📊 [`dashboard/index.html`](dashboard/index.html) *(enable GitHub Pages to host live)* |
+| **Standalone Interactive HTML Dashboard** (Live Duration Sliders & Excluded Toggle) | Live Web App (GitHub Pages) | 📊 [**Launch Interactive HTML Dashboard**](https://akshatmaindoli378-maker.github.io/cyclistic-bike-share-capstone/dashboard/) · [`source`](dashboard/index.html) |
 | **12-Slide Executive Presentation** (6-Step Rubric + Bonus Lens) | PDF (Inline Preview) & `.pptx` | 📑 [**View Slides PDF**](reports/Cyclistic_12_Month_Analysis.pdf) · [Download `.pptx`](reports/Cyclistic_12_Month_Analysis.pptx) |
 | **Full Executive Capstone Report** (ROCCC Audit, Charts & Portfolio Intro) | Markdown Report | 📄 [`reports/executive_report.md`](reports/executive_report.md) |
 | **Reproducible Analysis Notebook** (Executed End-to-End) | Jupyter (`.ipynb`) | 📓 [`12_month_analysis.ipynb`](12_month_analysis.ipynb) |
 | **12-Slide Speaker Script & Outline** | Markdown Outline | 🗣️ [`reports/slide_deck_outline.md`](reports/slide_deck_outline.md) |
 
-> **Interactive Views**: Explore the live 3-tab [Tableau Public Workbook](https://public.tableau.com/app/profile/akshat.maindoli/viz/GoogleCapstoneProjectAnalysingCyclisticData/ExecutiveDashboard) directly in your browser (Executive Dashboard `1400 × 900`, Classic Bike Fleet `1400 × 900`, and Data Audit & Sensitivity `1300 × 800`), or open `dashboard/index.html` locally for offline filtering.
+> **Interactive Views**: Explore the live 3-tab [Tableau Public Workbook](https://public.tableau.com/app/profile/akshat.maindoli/viz/GoogleCapstoneProjectAnalysingCyclisticData/ExecutiveDashboard) (Executive Dashboard `1400 × 900`, Classic Bike Fleet `1400 × 900`, and Data Audit & Sensitivity `1300 × 800`) or launch the [Live Interactive HTML Dashboard](https://akshatmaindoli378-maker.github.io/cyclistic-bike-share-capstone/dashboard/) directly in your browser.
 
 ---
 
