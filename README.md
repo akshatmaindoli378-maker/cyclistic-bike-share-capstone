@@ -18,7 +18,7 @@
 | **Standalone Interactive HTML Dashboard** (Live Duration Sliders & Excluded Toggle) | Live Web App (GitHub Pages) | 📊 [**Launch Interactive HTML Dashboard**](https://akshatmaindoli378-maker.github.io/cyclistic-bike-share-capstone/dashboard/) · [`source`](dashboard/index.html) |
 | **12-Slide Executive Presentation** (6-Step Rubric + Bonus Lens) | PDF (Inline Preview) & `.pptx` | 📑 [**View Slides PDF**](reports/Cyclistic_12_Month_Analysis.pdf) · [Download `.pptx`](reports/Cyclistic_12_Month_Analysis.pptx) |
 | **Full Executive Capstone Report** (ROCCC Audit, Charts & Portfolio Intro) | Markdown Report | 📄 [`reports/executive_report.md`](reports/executive_report.md) |
-| **Reproducible Analysis Notebook** (Executed End-to-End) | Jupyter (`.ipynb`) | 📓 [`12_month_analysis.ipynb`](12_month_analysis.ipynb) |
+| **Reproducible Analysis Notebook** (Executed End-to-End) | Kaggle (Live) & Jupyter | 📓 [**View on Kaggle**](https://www.kaggle.com/code/akshatmaindoli/cyclistic-12-month-bike-share-capstone-6-04m-ride) · [`12_month_analysis.ipynb`](12_month_analysis.ipynb) |
 | **12-Slide Speaker Script & Outline** | Markdown Outline | 🗣️ [`reports/slide_deck_outline.md`](reports/slide_deck_outline.md) |
 
 > **Interactive Views**: Explore the live 3-tab [Tableau Public Workbook](https://public.tableau.com/app/profile/akshat.maindoli/viz/GoogleCapstoneProjectAnalysingCyclisticData/ExecutiveDashboard) (Executive Dashboard `1400 × 900`, Classic Bike Fleet `1400 × 900`, and Data Audit & Sensitivity `1300 × 800`) or launch the [Live Interactive HTML Dashboard](https://akshatmaindoli378-maker.github.io/cyclistic-bike-share-capstone/dashboard/) directly in your browser.
