@@ -30,7 +30,14 @@ def main() -> None:
         md("""
 # Case Study 1: How Does a Bike-Share Navigate Speedy Success?
 **Cyclistic 12-Month Bike-Share Analysis (August 2025 – July 2026)**  
+*By **Akshat Maindoli**  |  Google Data Analytics Professional Certificate Capstone*  
 *Prepared for Lily Moreno (Director of Marketing) & the Cyclistic Executive Team*
+
+> **Live Companion Deliverables**:  
+> • 📊 **[Interactive 3-Dashboard Tableau Public Workbook](https://public.tableau.com/app/profile/akshat.maindoli/viz/GoogleCapstoneProjectAnalysingCyclisticData/ExecutiveDashboard)**  
+> • 🌐 **[Live Interactive HTML Dashboard (GitHub Pages)](https://akshatmaindoli378-maker.github.io/cyclistic-bike-share-capstone/dashboard/)**  
+> • 📑 **[12-Slide Executive Presentation (PDF)](https://github.com/akshatmaindoli378-maker/cyclistic-bike-share-capstone/blob/main/reports/Cyclistic_12_Month_Analysis.pdf)**  
+> • 💻 **[Full Code & Report on GitHub](https://github.com/akshatmaindoli378-maker/cyclistic-bike-share-capstone)**
 
 ### 1. Ask — Business Task & Key Stakeholders
 - **Business Task**: Analyze 12 full months of Chicago & Evanston Divvy/Cyclistic trip data (`Aug 2025 – Jul 2026`) to answer **how annual members and casual riders use Cyclistic bikes differently**, delivering clear visual evidence and **top three data-backed recommendations** to support a digital marketing campaign converting casual riders into more profitable annual members.
@@ -87,8 +94,24 @@ MONTH_LABELS = [
 DAY_ORDER = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 DAY_SHORT = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 
-PARQUET_PATH = Path('data/cyclistic_12m_classified.parquet')
-AUDIT_PATH = Path('data/dataset_audit_summary.json')
+def resolve_data_file(filename: str) -> Path:
+    # Locate data files automatically both locally (data/) and on Kaggle (/kaggle/input/)
+    local_path = Path('data') / filename
+    if local_path.exists():
+        return local_path
+    kaggle_root = Path('/kaggle/input')
+    if kaggle_root.exists():
+        matches = list(kaggle_root.rglob(filename))
+        if matches:
+            return matches[0]
+    raise FileNotFoundError(
+        f"Could not locate '{filename}'. Locally, run scripts/build_dataset.py; "
+        f"on Kaggle, attach the Cyclistic 12M dataset containing '{filename}'."
+    )
+
+PARQUET_PATH = resolve_data_file('cyclistic_12m_classified.parquet')
+AUDIT_PATH = resolve_data_file('dataset_audit_summary.json')
+print(f"Loaded Parquet from         : {PARQUET_PATH}")
 
 df_12months = pd.read_parquet(PARQUET_PATH)
 with open(AUDIT_PATH, 'r', encoding='utf-8') as f:
